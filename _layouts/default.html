@@ -13,19 +13,19 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="{{ '/assets/images/site-thumbnail.png' | absolute_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=20261219' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=20261219b' | relative_url }}">
   </head>
   <body>
     <header class="site-header">
       <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} class="is-active" aria-current="page"{% endif %}>Home</a>
         <div class="nav-dropdown">
-          <button class="nav-dropdown-button" type="button" aria-expanded="false" aria-haspopup="true">
+          <button class="nav-dropdown-button{% if page.url contains '/posts' %} is-active{% endif %}" type="button" aria-expanded="false" aria-haspopup="true">
             Posts
             <span aria-hidden="true">⌄</span>
           </button>
-          <div class="nav-dropdown-menu">
+          <div class="nav-dropdown-menu" role="menu">
             <a href="{{ '/posts.html' | relative_url }}">All posts</a>
             <a href="{{ '/posts.html#guides' | relative_url }}">Guides</a>
             <a href="{{ '/posts.html#projects' | relative_url }}">Projects</a>
@@ -42,5 +42,31 @@
     <footer class="site-footer">
       <a href="{{ '/' | relative_url }}">Home</a>
     </footer>
+    <script>
+      const postsMenu = document.querySelector(".nav-dropdown");
+      const postsButton = document.querySelector(".nav-dropdown-button");
+
+      if (postsMenu && postsButton) {
+        postsButton.addEventListener("click", () => {
+          const open = postsMenu.classList.toggle("is-open");
+          postsButton.setAttribute("aria-expanded", String(open));
+        });
+
+        document.addEventListener("click", (event) => {
+          if (!postsMenu.contains(event.target)) {
+            postsMenu.classList.remove("is-open");
+            postsButton.setAttribute("aria-expanded", "false");
+          }
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape") {
+            postsMenu.classList.remove("is-open");
+            postsButton.setAttribute("aria-expanded", "false");
+            postsButton.focus();
+          }
+        });
+      }
+    </script>
   </body>
 </html>
