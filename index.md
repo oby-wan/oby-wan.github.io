@@ -1,4 +1,4 @@
-# Oby's Notes
+# My Blog
 
 Personal notes and guides about computers, software, games, and whatever else I happen to get working.
 
