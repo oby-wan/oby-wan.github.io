@@ -9,19 +9,19 @@ content:
     path: _collectible_photos
     filename: '{primary}.md'
     view:
-      fields: [image, caption]
+      fields: [title, gallery]
     fields:
       - name: title
-        label: Photo name
+        label: Batch name
         type: string
         required: true
-      - name: image
-        label: Photo
+      - name: gallery
+        label: Photos (select multiple)
         type: image
+        options:
+          multiple: true
+          unique: true
         required: true
-      - name: caption
-        label: Caption (optional)
-        type: text
 
   - name: taiwan_photos
     label: Taiwan photos
@@ -29,19 +29,19 @@ content:
     path: _taiwan_photos
     filename: '{primary}.md'
     view:
-      fields: [image, caption]
+      fields: [title, gallery]
     fields:
       - name: title
-        label: Photo name
+        label: Batch name
         type: string
         required: true
-      - name: image
-        label: Photo
+      - name: gallery
+        label: Photos (select multiple)
         type: image
+        options:
+          multiple: true
+          unique: true
         required: true
-      - name: caption
-        label: Caption (optional)
-        type: text
 
   - name: posts
     label: Blog posts

@@ -7,14 +7,15 @@ description: A photo gallery from Taiwan.
 # Taiwan
 
 <section class="gallery-photo-grid" aria-label="Taiwan photos">
-  {% assign photos = site.taiwan_photos | sort: "title" %}
-  {% for photo in photos %}
-  <figure class="gallery-photo">
-    <img src="{{ photo.image | relative_url }}" alt="{{ photo.caption | default: photo.title | escape }}" loading="lazy">
-    {% if photo.caption %}<figcaption>{{ photo.caption | escape }}</figcaption>{% endif %}
-  </figure>
+  {% assign batches = site.taiwan_photos | sort: "title" %}
+  {% for batch in batches %}
+    {% for image in batch.gallery %}
+    <figure class="gallery-photo">
+      <img src="{{ image | relative_url }}" alt="{{ batch.title | escape }} photo {{ forloop.index }}" loading="lazy">
+    </figure>
+    {% endfor %}
   {% else %}
-  <p class="gallery-empty">No photos yet. Add one from the <strong>Taiwan photos</strong> collection in the CMS.</p>
+  <p class="gallery-empty">No photos yet. Add a batch in the <strong>Taiwan photos</strong> CMS collection using “Photos (select multiple)”.</p>
   {% endfor %}
 </section>
 
