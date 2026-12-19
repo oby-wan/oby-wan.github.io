@@ -114,13 +114,13 @@ body {
 .nav-dropdown-menu {
   position: absolute;
   z-index: 20;
-  right: 0;
+  left: 50%;
   top: calc(100% + 0.55rem);
-  min-width: 10.5rem;
+  min-width: 11.5rem;
   padding: 0.45rem;
   visibility: hidden;
   opacity: 0;
-  transform: translateY(-5px);
+  transform: translate(-50%, -5px);
   background: rgba(255, 255, 255, 0.98);
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -133,7 +133,7 @@ body {
 .nav-dropdown.is-open .nav-dropdown-menu {
   visibility: visible;
   opacity: 1;
-  transform: translateY(0);
+  transform: translate(-50%, 0);
 }
 
 .nav-dropdown.is-open .nav-dropdown-button {
