@@ -1,3 +1,11 @@
+---
+layout: default
+title: Running The Grinch (2000) on an Apple Silicon Mac
+date: 2026-12-18
+categories: [gaming]
+permalink: /running-the-grinch-on-apple-silicon.html
+---
+
 # Running The Grinch (2000) on an Apple Silicon Mac
 
 **December 18, 2026**

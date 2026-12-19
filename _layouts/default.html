@@ -13,7 +13,7 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="{{ '/assets/images/site-thumbnail.png' | absolute_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=20261219e' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=20261219f' | relative_url }}">
   </head>
   <body>
     <header class="site-header">
@@ -36,6 +36,9 @@
     </header>
 
     <main class="page-content">
+      {% if page.cover %}
+      <img class="post-cover" src="{{ page.cover | relative_url }}" alt="{{ page.title | escape }}">
+      {% endif %}
       {{ content }}
     </main>
 

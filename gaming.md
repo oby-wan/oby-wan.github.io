@@ -5,4 +5,7 @@ title: Gaming
 
 # Gaming
 
-- [Running The Grinch (2000) on an Apple Silicon Mac](running-the-grinch-on-apple-silicon.md) — December 18, 2026
+{% assign gaming_posts = site.posts | where_exp: "post", "post.categories contains 'gaming'" %}
+{% for post in gaming_posts %}
+- [{{ post.title }}]({{ post.url | relative_url }}) — {{ post.date | date: "%B %-d, %Y" }}
+{% endfor %}

@@ -4,6 +4,8 @@ Personal notes and guides about computers, software, games, and whatever else I 
 
 ## Recent posts
 
-- [Running The Grinch (2000) on an Apple Silicon Mac](running-the-grinch-on-apple-silicon.md) — December 18, 2026
+{% for post in site.posts limit: 3 %}
+- [{{ post.title }}]({{ post.url | relative_url }}) — {{ post.date | date: "%B %-d, %Y" }}
+{% endfor %}
 
 [View all posts](posts.html)
