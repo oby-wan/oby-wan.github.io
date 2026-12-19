@@ -461,18 +461,6 @@ pre code {
   height: 9rem;
 }
 
-.album-art-moments {
-  background: linear-gradient(140deg, #f8b4a6, #f4d8c8 48%, #b4c8ee);
-}
-
-.album-art-places {
-  background: linear-gradient(155deg, #91c6d9, #d6e8df 54%, #f6d29b);
-}
-
-.album-art-favourites {
-  background: linear-gradient(140deg, #b8b6ee, #eac6d9 55%, #f6d6ad);
-}
-
 .album-art-taiwan {
   background: linear-gradient(145deg, #75bfc2, #cce4d9 52%, #f2c88f);
 }
@@ -495,41 +483,6 @@ pre code {
   border: 1px solid rgba(255, 255, 255, 0.65);
   border-radius: 50%;
   box-shadow: 0 0 0 1.15rem rgba(255, 255, 255, 0.14), 0 0 0 2.3rem rgba(255, 255, 255, 0.1);
-}
-
-.album-spark {
-  position: absolute;
-  width: 0.75rem;
-  height: 0.75rem;
-  background: rgba(255, 255, 255, 0.9);
-  border-radius: 50%;
-  transform: translate(2.6rem, -2rem);
-}
-
-.album-horizon {
-  position: absolute;
-  right: -10%;
-  bottom: -3.4rem;
-  left: -10%;
-  height: 7rem;
-  background: rgba(255, 255, 255, 0.34);
-  border-radius: 50% 50% 0 0;
-  transform: rotate(-5deg);
-}
-
-.album-sun {
-  width: 3.2rem;
-  height: 3.2rem;
-  background: rgba(255, 255, 255, 0.72);
-  border-radius: 50%;
-  box-shadow: 0 0 0 0.8rem rgba(255, 255, 255, 0.13);
-  transform: translateY(-1rem);
-}
-
-.album-heart {
-  color: rgba(255, 255, 255, 0.88);
-  font-size: 4.5rem;
-  line-height: 1;
 }
 
 .album-mark {
