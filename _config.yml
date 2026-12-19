@@ -1,0 +1,8 @@
+title: My Blog
+description: Personal notes and guides about computers, software, games, and whatever else I happen to get working.
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
