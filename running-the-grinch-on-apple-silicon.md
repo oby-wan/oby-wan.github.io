@@ -4,6 +4,8 @@
 
 This guide gets Konami's 2000 PC game *The Grinch* running on an Apple Silicon Mac in a centered 1024 x 768 window, played with a PS5 controller. It uses three free tools: Whisky to run Windows programs, DxWnd to get past the game's 16-bit color check, and JoyToKey to turn controller buttons into keyboard keys.
 
+> **Recommendation:** This guide will get you set up with the PC version, but if you want to enjoy playing the game, download a Dreamcast copy of the game because that version has analog controls.
+
 ## What you need
 
 | Item | What it does | Where to get it |
