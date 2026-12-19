@@ -1,8 +1,48 @@
 media:
-  input: assets/images/posts
-  output: /assets/images/posts
+  input: assets/images
+  output: /assets/images
 
 content:
+  - name: collectible_photos
+    label: Collectibles photos
+    type: collection
+    path: _collectible_photos
+    filename: '{primary}.md'
+    view:
+      fields: [image, caption]
+    fields:
+      - name: title
+        label: Photo name
+        type: string
+        required: true
+      - name: image
+        label: Photo
+        type: image
+        required: true
+      - name: caption
+        label: Caption (optional)
+        type: text
+
+  - name: taiwan_photos
+    label: Taiwan photos
+    type: collection
+    path: _taiwan_photos
+    filename: '{primary}.md'
+    view:
+      fields: [image, caption]
+    fields:
+      - name: title
+        label: Photo name
+        type: string
+        required: true
+      - name: image
+        label: Photo
+        type: image
+        required: true
+      - name: caption
+        label: Caption (optional)
+        type: text
+
   - name: posts
     label: Blog posts
     type: collection
