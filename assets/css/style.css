@@ -82,6 +82,60 @@ body {
   background: var(--surface);
 }
 
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-button {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.38rem 0.75rem;
+  border: 0;
+  border-radius: 999px;
+  color: var(--muted);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.nav-dropdown:hover .nav-dropdown-button,
+.nav-dropdown:focus-within .nav-dropdown-button {
+  color: var(--ink);
+  background: var(--surface);
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  z-index: 20;
+  right: 0;
+  top: calc(100% + 0.55rem);
+  min-width: 10.5rem;
+  padding: 0.45rem;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.13);
+  transition: opacity 150ms ease, transform 150ms ease, visibility 150ms;
+}
+
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.nav-dropdown-menu a {
+  display: block;
+  padding: 0.48rem 0.65rem;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
 .page-content {
   margin-bottom: 1.75rem;
   padding: clamp(1.5rem, 5vw, 3rem);
