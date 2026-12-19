@@ -10,6 +10,10 @@
   <body>
     <header class="site-header">
       <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/posts.html' | relative_url }}">Posts</a>
+      </nav>
     </header>
 
     <main class="page-content">
