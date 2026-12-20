@@ -13,7 +13,7 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="{{ '/assets/images/site-thumbnail.png' | absolute_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=20261219f' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=20261220a' | relative_url }}">
   </head>
   <body>
     <header class="site-header">
@@ -23,7 +23,7 @@
         <div class="nav-dropdown">
           <button class="nav-dropdown-button{% if page.url contains '/posts' %} is-active{% endif %}" type="button" aria-expanded="false" aria-haspopup="true">
             Posts
-            <span aria-hidden="true">⌄</span>
+            <span class="nav-dropdown-hint" aria-hidden="true">MENU</span>
           </button>
           <div class="nav-dropdown-menu" role="menu">
             <a href="{{ '/guides.html' | relative_url }}">Guides</a>
